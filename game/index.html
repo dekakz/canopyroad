@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CANOPYROAD — every branch-bridge you grow stays forever and rewires the map: 2,880 km², 72 named landmarks, 480 route lanterns, 144 grove tasks, 24 settlements, 5 ways to travel</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #10251c; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="CANOPYROAD open world: grow living branch-bridges over chasms and rivers, ride a root-cart, glide on a leaf, deliver seed-pods between 24 settlements before dusk"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main-loop-screens.js"></script>
+</body>
+</html>
